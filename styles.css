@@ -1,0 +1,416 @@
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-image: url(vila.png);
+  background-attachment: fixed;
+  background-position-x: center;
+  background-position-y: -150px;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0px 5px 20px black;
+}
+#TitleBar {
+  position: relative;
+  height: 75px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#TitleBar > * {
+  display: inline;
+  vertical-align: middle;
+}
+button {
+  background-color: rgba(137, 43, 226, 0);
+  border: 2px solid white;
+  border-radius: 5px;
+  padding: 5px;
+  font-family: montserrat;
+  font-weight: bolder;
+  font-size: larger;
+  color: white;
+  filter: drop-shadow(0px 2px 2px black);
+  transition: all 300ms linear;
+}
+button:hover {
+  background-color: rgba(0, 153, 255, 0.979);
+}
+#botao {
+  background-color: rgb(255, 0, 0);
+  border: 2px solid white;
+  border-radius: 5px;
+  padding: 5px;
+  font-family: faithfull;
+  text-decoration: none;
+  font-size: larger;
+  color: white;
+  filter: drop-shadow(0px 0px 2px white);
+  transition: all 300ms linear;
+  position: relative;
+  right: 10px;
+}
+header a {
+  text-decoration: none;
+}
+header h1 {
+  position: relative;
+  left: 10px;
+  font-family: minecraft;
+  color: white;
+  font-weight: 500;
+}
+header img {
+  width: 30px;
+}
+nav {
+  display: flex;
+  height: 25px;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+nav ul {
+  list-style: none;
+  justify-content: space-around;
+  height: 25px;
+}
+nav li {
+  background-image: none;
+  font-family: Montserrat;
+  height: 25px;
+  margin: 0;
+  color: white;
+  padding: 0 3dvw;
+  float: left;
+  background-color: rgb(16, 16, 16);
+  transition: all 300ms ease-in-out;
+}
+a {
+  color: rgb(255, 230, 0);
+}
+nav li:hover {
+  background-image: url(https://i.redd.it/841666uly00b1.gif);
+  background-size: 50px;
+  box-shadow: 0px 10px 50px purple;
+}
+#Background {
+  background-image: url(0349c21114b361fdc9a442e582fd27c7.jpg);
+  background-size: 64px;
+  height: 100px;
+  width: 100%;
+}
+
+section {
+  margin: 30px 25px 30px;
+  font-family: Montserrat;
+  text-align: center;
+}
+
+.boxes {
+  display: flex;
+  flex: 1 1 45dvh;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.boxes article {
+  box-shadow: 0px 0px 15px black;
+  color: white;
+  margin: 20px 0px;
+  border-radius: 25px;
+  height: 30dvh;
+  width: 30dvh;
+  border: 5px solid #7dab50;
+  flex-direction: column;
+  display: flex;
+  text-align: center;
+  justify-content: space-around;
+  background-image: url(terra.jpg);
+  text-shadow: 1px 1px 2px black;
+}
+.meio {
+  margin: 0;
+  font-family: Minecraft;
+  font-size: 5dvh;
+}
+article img {
+  padding-top: 3dvh;
+  height: 10dvh;
+  z-index: 2;
+  width: 10dvh;
+  margin: 0;
+  filter: drop-shadow(3px 2px 2px black);
+}
+.extremo {
+  font-family: Montserrat;
+  font-weight: bolder;
+}
+.transparencia {
+  background-color: black;
+  z-index: -1;
+  height: fit-content;
+  width: fit-content;
+  opacity: 10%;
+}
+.texto {
+  padding: 15px;
+  filter: blur(0px);
+  opacity: 100%;
+  backdrop-filter: blur(50px);
+  z-index: -1;
+  color: white;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.273);
+}
+.texto p {
+  padding: 10px 0px 0px;
+  text-align: left;
+}
+.curso {
+  display: flex;
+  flex: 1 1 45dvh;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.curso article {
+  box-shadow: 0px 0px 15px black;
+  color: white;
+  margin: 20px 0px;
+  border-radius: 25px;
+  height: 30dvh;
+  width: 30dvh;
+  border: 5px solid #361906;
+  flex-direction: column;
+  display: flex;
+  text-align: center;
+  background-image: url(crafting.png);
+  background-size: cover;
+  text-shadow: 1px 1px 2px black;
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+}
+.curso .meio {
+  font-size: 3.6dvh;
+}
+
+table {
+  background-color: rgba(0, 0, 0, 0.295);
+  border-collapse: collapse;
+  border-left: 0;
+  border-radius: 15px;
+  border-spacing: 0px;
+  width: 100%;
+}
+th,
+td,
+td {
+  border: 1px solid rgba(255, 255, 255, 0.273);
+  border-left: 0;
+  padding: 15px;
+  width: 25%;
+}
+th {
+  border-top: 0;
+}
+
+#tabela {
+  display: flex;
+  margin: 25px 0px 25px;
+  opacity: 100%;
+  backdrop-filter: blur(50px);
+  z-index: -1;
+  color: white;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.273);
+}
+.baixo {
+  border-bottom: 0;
+}
+.direita {
+  border-right: 0;
+}
+#mapa {
+  margin-top: 30px;
+  width: 100%;
+  filter: drop-shadow(3px 2px 12px black);
+}
+#localizacao li {
+  justify-self: start;
+  list-style: square;
+  margin-left: 25px;
+}
+#red::marker {
+  font-size: larger;
+  color: red;
+  text-shadow: 2px 2px 2px black;
+}
+#gray::marker {
+  font-size: larger;
+  color: #464e51;
+  border: 2px solid black;
+}
+.legenda {
+  padding: 15px;
+  filter: blur(0px);
+  opacity: 100%;
+  backdrop-filter: blur(50px);
+  z-index: -1;
+  color: white;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.273);
+  width: fit-content;
+  justify-self: start;
+}
+table img {
+  height: 30px;
+  filter: drop-shadow(1px 1px 1px black);
+}
+td img,
+td span {
+  vertical-align: middle;
+}
+
+.formulario {
+  margin-top: 30px;
+  padding: 15px;
+  filter: blur(0px);
+  backdrop-filter: blur(50px);
+  color: white;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.273);
+  background-color: rgba(0, 0, 0, 0.295);
+}
+fieldset {
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  border-radius: 5px;
+  padding: 0 15px;
+  gap: 15px;
+}
+fieldset > * {
+  margin: 15px 0;
+}
+.formulario div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+}
+#junta {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#junta input {
+  width: 100%;
+  height: 200px;
+  text-align: start;
+}
+input {
+  border: 1.5px solid rgba(255, 255, 255, 0.295);
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.192);
+  height: 25px;
+  padding: 0 5px 0 5px;
+  color: white;
+  transition: all 300ms ease-in-out;
+}
+input:focus {
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.308);
+  color: rgb(255, 255, 255);
+}
+input::placeholder {
+  color: rgba(248, 248, 248, 0.63);
+}
+input[type="text"] {
+  width: 50%;
+  color: rgba(248, 248, 248, 0.63);
+}
+
+input[type="text"]:focus {
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.308);
+  color: rgb(255, 255, 255);
+  width: 100%;
+}
+input[type="radio"] {
+  color: rgba(255, 255, 255, 0.308);
+  background-color: rgba(255, 255, 255, 0.308);
+  appearance: none;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  transition: all 300ms linear;
+}
+input[type="radio"]:checked {
+  background-color: rgba(248, 248, 248, 0.63);
+  border: 2px solid yellow;
+}
+footer {
+  color: white;
+  font-family: montserrat;
+}
+#obs {
+  width: 50%;
+  margin: 0 25px;
+  background-color: rgba(0, 0, 0, 0.295);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 5px;
+  color: white;
+  font-family: Montserrat;
+  list-style: decimal;
+  text-align: left;
+  border: 1px solid rgba(0, 0, 0, 0.185);
+  font-size: xx-small;
+}
+#obs > * {
+  margin: 10px 5px;
+}
+footer img {
+  position: absolute;
+  right: 0px;
+  height: 50px;
+}
+#rodape {
+  display: flex;
+  align-items: center;
+  margin-top: 25px;
+  height: 100px;
+  background-image: url(0349c21114b361fdc9a442e582fd27c7.jpg);
+  background-size: 64px;
+  box-shadow: 0px -5px 20px black;
+}
+address {
+  font-style: normal;
+}
+#rodape h2 {
+  font-size: 14px;
+}
+#rodape p {
+  font-size: 12px;
+}
+#rodape > * {
+  margin: 0px 25px;
+}
+@font-face {
+  font-family: Minecraft;
+  src: url(MinecraftTen-VGORe.ttf);
+}
+@font-face {
+  font-family: Montserrat;
+  src: url(Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+  font-family: faithfull;
+  src: url(mineglyph-faithful.ttf);
+}
